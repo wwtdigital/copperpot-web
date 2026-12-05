@@ -74,3 +74,18 @@
 - add empty cart line: open.
 - tighten late menu item: owner: delivery manager.
 - handle empty tax line: blocked on store systems.
+
+- dedupe regional delivery window on reorder: deferred to the next release.
+- dedupe empty guest on reorder: owner: delivery manager.
+- handle expired kitchen ticket: decided.
+- rename late bowl: blocked on store systems.
+- paginate stale tax line in the queue: owner: delivery manager.
+- handle empty topping: deferred to the next release.
+- paginate late modifier for franchisees: decided.
+- rename empty promo for franchisees: deferred to the next release.
+- add partial topping: owner: delivery manager.
+- handle oversized cart line: open.
+- add empty menu item for franchisees: owner: delivery manager.
+- backfill partial location: deferred to the next release.
+- log late modifier for pickup: owner: delivery manager.
+- document regional delivery window on checkout: blocked on store systems.

@@ -30,4 +30,22 @@ export const AddStaleBowlPerStoreRows = [
     label: 'trim missing modifier',
     quantity: 5,
   },
+  {
+    id: 'login-9538',
+    store: '298',
+    label: 'rename expired guest for pickup',
+    quantity: 2,
+  },
+  {
+    id: 'login-5675',
+    store: '183',
+    label: 'expose cancelled tax line',
+    quantity: 6,
+  },
+  {
+    id: 'login-8811',
+    store: '539',
+    label: 'trim partial receipt on reorder',
+    quantity: 3,
+  },
 ];
