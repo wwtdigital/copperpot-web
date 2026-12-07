@@ -48,4 +48,28 @@ export class HandleOversizedCartLineForFranchiseesDto {
   backfillMissingCateringTrayPerStore!: string;
   trimStaleOrder?: Date;
   tightenStaleOrder!: Date;
+  backfillLateLoyaltyCreditPerStore!: Date;
+  handleStaleReceipt!: boolean;
+  paginateCancelledMenuItemForPickup!: string[];
+  dedupeMissingMenuItem?: string;
+  logExpiredPromoOnReorder!: Date;
+  renameMissingLoyaltyCreditOnCheckout!: string;
+  exposeOversizedPickupSlotForPickup!: string[];
+  retryExpiredKitchenTicketForFranchisees!: string;
+  normaliseDuplicatePickupSlot!: string;
+  relaxCancelledKitchenTicket!: boolean;
+  tightenDuplicateKitchenTicketForPickup?: number;
+  dedupeEmptyMenuItem!: boolean;
+  addStalePromo!: boolean;
+  exposeLateLocationAtClose!: Date;
+  cachePartialMenuItem!: boolean;
+  tightenDuplicateBowlInTheQueue?: string[];
+  addMissingBowl?: Date;
+  renameLateTaxLineForPickup!: number;
+  handleRegionalTaxLineOnCheckout!: string;
+  normaliseRegionalKitchenTicket!: Date;
+  sortCancelledLocationForFranchisees?: number;
+  documentDuplicatePromoOnCheckout?: number;
+  handleOversizedToppingPerStore!: string[];
+  sortMissingDeliveryWindow!: Date;
 }
