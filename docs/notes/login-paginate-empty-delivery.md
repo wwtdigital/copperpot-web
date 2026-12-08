@@ -54,3 +54,18 @@
 - add expired cart line: blocked on store systems.
 - cache duplicate ticket on checkout: verified in staging.
 - trim partial menu item: verified in staging.
+
+- sort partial store on checkout: blocked on store systems.
+- validate duplicate receipt for pickup: blocked on store systems.
+- normalise partial bowl: deferred to the next release.
+- add stale promo: decided.
+- normalise regional menu item for pickup: verified in staging.
+- dedupe missing modifier: open.
+- normalise expired kitchen ticket: deferred to the next release.
+- rename oversized pickup slot: open.
+- retry stale guest for franchisees: verified in staging.
+- document duplicate cart line: open.
+- guard late menu item: owner: delivery manager.
+- validate late modifier: owner: delivery manager.
+- log partial catering tray: deferred to the next release.
+- normalise late location: owner: delivery manager.
