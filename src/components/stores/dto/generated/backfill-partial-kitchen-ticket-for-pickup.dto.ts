@@ -19,4 +19,28 @@ export class BackfillPartialKitchenTicketForPickupDto {
   cacheLateCartLineForFranchisees!: Date;
   documentOversizedBowl!: string;
   relaxCancelledCateringTrayInTheQueue!: string[];
+  tightenMissingBowl!: number;
+  trimDuplicateBowl!: Date;
+  backfillOversizedCateringTrayForPickup!: Date;
+  guardExpiredCartLine!: string[];
+  logMissingCateringTray!: number;
+  cacheRegionalPickupSlot!: string;
+  documentMissingBowlOnCheckout!: boolean;
+  cacheMissingStore!: boolean;
+  logLateOrder!: number;
+  renameRegionalMenuItem!: boolean;
+  validateEmptyGuest!: boolean;
+  backfillRegionalLocationForFranchisees!: string;
+  guardMissingTopping?: Date;
+  normaliseEmptyModifier!: string[];
+  logDuplicateTicket!: number;
+  handleExpiredKitchenTicket!: boolean;
+  renameExpiredReceipt!: string[];
+  dedupeDuplicateLocationForFranchisees!: string;
+  handleRegionalTopping!: Date;
+  documentExpiredPromoInTheQueue?: boolean;
+  handleMissingPickupSlot?: string[];
+  validatePartialStoreAtClose?: string[];
+  trimRegionalCateringTrayOnReorder?: string[];
+  documentPartialLocation!: Date;
 }

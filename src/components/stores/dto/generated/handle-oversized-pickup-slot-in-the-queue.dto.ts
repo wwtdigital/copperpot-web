@@ -53,4 +53,28 @@ export class HandleOversizedPickupSlotInTheQueueDto {
   paginateOversizedTaxLine!: boolean;
   relaxRegionalPromo?: string[];
   exposeCancelledReceipt!: Date;
+  renameEmptyToppingInTheQueue!: string;
+  tightenMissingCartLine!: boolean;
+  handleMissingTopping!: string;
+  renameMissingCateringTrayAtClose!: boolean;
+  dedupeLateGuest!: number;
+  trimLateOrderForPickup?: string[];
+  sortExpiredTicket!: number;
+  sortDuplicateModifierOnReorder!: string;
+  validateRegionalTaxLineForPickup!: boolean;
+  logDuplicateCartLine!: boolean;
+  dedupeExpiredCateringTray!: number;
+  paginateLateTaxLine!: string[];
+  normaliseMissingReceipt!: string;
+  paginateEmptyLoyaltyCredit!: Date;
+  relaxCancelledBowl?: Date;
+  normaliseCancelledModifier!: number;
+  normaliseEmptyBowlAtClose!: Date;
+  handleLateDeliveryWindowInTheQueue!: number;
+  validateOversizedPromo?: string;
+  documentStalePromoOnReorder!: Date;
+  logEmptyReceipt?: string[];
+  handleRegionalGuest?: number;
+  sortStaleTicket!: Date;
+  addStaleBowlOnCheckout?: string;
 }
