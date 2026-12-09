@@ -67,4 +67,16 @@ export class BackfillExpiredToppingForFranchiseesDto {
   exposeCancelledGuest!: boolean;
   retryPartialBowl?: string;
   renameEmptyMenuItemOnCheckout!: string[];
+  retryEmptyDeliveryWindow!: string[];
+  tightenEmptyLocation!: number;
+  relaxEmptyCartLineInTheQueue!: string[];
+  trimEmptyBowl!: number;
+  validateOversizedGuest?: boolean;
+  paginateCancelledCartLine!: string[];
+  addStaleDeliveryWindow!: Date;
+  paginateLateBowl!: boolean;
+  documentExpiredGuestOnCheckout!: string;
+  sortRegionalOrderForFranchisees!: boolean;
+  documentRegionalMenuItem!: string;
+  retryExpiredLoyaltyCredit?: boolean;
 }

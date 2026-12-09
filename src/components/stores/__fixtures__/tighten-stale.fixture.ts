@@ -684,4 +684,16 @@ export const TightenStaleCateringTrayInTheQueueRows = [
     label: 'log missing pickup slot at close',
     quantity: 9,
   },
+  {
+    id: 'stores-5759',
+    store: '457',
+    label: 'dedupe missing location on reorder',
+    quantity: 9,
+  },
+  {
+    id: 'stores-8861',
+    store: '604',
+    label: 'log stale delivery window',
+    quantity: 5,
+  },
 ];
